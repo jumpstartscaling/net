@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "repository": "jumpstartscaling/net",
+  "repository_id": 1114718401,
+  "revision": "9c959f681961482e3804c7982782706e8e1bf690",
+  "scope": "Pinned repository source and inventory",
+  "owner": null,
+  "authority_state": "none",
+  "deployment_verified": false,
+  "atlas": [
+    {
+      "id": "op.1",
+      "kind": "operation",
+      "name": "Load homepage content concurrently",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    },
+    {
+      "id": "asset",
+      "kind": "subsystem",
+      "name": "Assets and data",
+      "purpose": "The ledger classifies 44 paths under assets and data at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 44
+    },
+    {
+      "id": "cfg",
+      "kind": "subsystem",
+      "name": "Project and build definitions",
+      "purpose": "The ledger classifies 17 paths under project and build definitions at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 17
+    },
+    {
+      "id": "doc",
+      "kind": "subsystem",
+      "name": "Documentation",
+      "purpose": "The ledger classifies 107 paths under documentation at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 107
+    },
+    {
+      "id": "other",
+      "kind": "subsystem",
+      "name": "Other tracked objects",
+      "purpose": "The ledger classifies 7 paths under other tracked objects at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 7
+    },
+    {
+      "id": "src",
+      "kind": "subsystem",
+      "name": "Implementation files",
+      "purpose": "The ledger classifies 551 paths under implementation files at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 551
+    },
+    {
+      "id": "test",
+      "kind": "subsystem",
+      "name": "Checks and examples",
+      "purpose": "The ledger classifies 9 paths under checks and examples at this revision.",
+      "owner": "Pending review",
+      "entry": "coverage.json",
+      "callers": "Caller identity unverified",
+      "dependencies": "Git tree metadata only",
+      "outputs": "Path inventory",
+      "trace": [
+        "e.tree",
+        "e.commit",
+        "e.inventory"
+      ],
+      "path_count": 9
+    },
+    {
+      "id": "trace1",
+      "kind": "subsystem",
+      "name": "frontend/src/pages/index.astro",
+      "purpose": "The homepage combines site settings, navigation and page content in one asynchronous operation.",
+      "owner": "Pending review",
+      "entry": "frontend/src/pages/index.astro",
+      "callers": "Caller identity unverified",
+      "dependencies": "Pinned source evidence",
+      "outputs": "See operation records",
+      "trace": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "path_count": 1
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e.tree",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/net/tree/9c959f681961482e3804c7982782706e8e1bf690",
+      "claim": "The checked tree contains 736 tracked paths."
+    },
+    {
+      "id": "e.commit",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/net/commit/9c959f681961482e3804c7982782706e8e1bf690",
+      "claim": "The pinned commit names tree efa328f7ba8aa515a70adebafe435f53f6aee8a2."
+    },
+    {
+      "id": "e.inventory",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/net/tree/9c959f681961482e3804c7982782706e8e1bf690",
+      "claim": "The coverage ledger groups all 736 tracked paths by subsystem at this revision."
+    },
+    {
+      "id": "e.1.code",
+      "kind": "source",
+      "repository": "jumpstartscaling/net",
+      "revision": "9c959f681961482e3804c7982782706e8e1bf690",
+      "path": "frontend/src/pages/index.astro",
+      "start_line": 18,
+      "end_line": 18,
+      "anchor": "const [globals, navigation, page] = await Promise.all",
+      "url": "https://github.com/jumpstartscaling/net/blob/9c959f681961482e3804c7982782706e8e1bf690/frontend/src/pages/index.astro#L18-L18"
+    },
+    {
+      "id": "e.1.machine",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/net/blob/9c959f681961482e3804c7982782706e8e1bf690/frontend/src/pages/index.astro#L20",
+      "claim": "When a site ID is missing the navigation result is empty and the page result is null.",
+      "basis": "Pinned source or its documentation"
+    },
+    {
+      "id": "e.1.human",
+      "kind": "offline_proof",
+      "url": "https://github.com/jumpstartscaling/net/blob/9c959f681961482e3804c7982782706e8e1bf690/frontend/src/pages/index.astro#L21",
+      "claim": "The homepage combines site settings, navigation and page content in one asynchronous operation.",
+      "basis": "Pinned source or its documentation"
+    }
+  ],
+  "relations": [
+    {
+      "id": "link.1",
+      "from": "trace1",
+      "to": "op.1",
+      "predicate": "CONTAINS",
+      "claim": "Load homepage content concurrently",
+      "scope": "jumpstartscaling/net@9c959f681961482e3804c7982782706e8e1bf690",
+      "limitation": "Pinned source only. Runtime unverified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ],
+      "truth_class": "declared",
+      "authority_state": "none",
+      "harris_anchor_lane": "code-harris",
+      "source_revision": "9c959f681961482e3804c7982782706e8e1bf690"
+    }
+  ],
+  "findings": [],
+  "boundaries": [
+    {
+      "source": "trace1",
+      "target": "Owner runtime or consuming service",
+      "contract": "When a site ID is missing the navigation result is empty and the page result is null.",
+      "gap": "The source establishes a candidate operation. Its running consumer and revision have not been verified.",
+      "evidence": [
+        "e.1.code",
+        "e.1.machine",
+        "e.1.human"
+      ]
+    }
+  ],
+  "lineage": []
+}
